@@ -1,117 +1,91 @@
-<p align="center">
-  <img alt="Raj Kushwaha banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,50:4B00FF,100:00E5FF&height=200&section=header&text=RAJ%20KUSHWAHA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=17" width="100%" />
-</p>
+<h1 align="center">Hi 👋, I'm Raj Kushwaha</h1>
 
-<h1 align="center">⚡ Hey, I'm Raj Kushwaha</h1>
+<h3 align="center">Aspiring Software Developer | AI & ML Student | Problem Solver</h3>
 
 <p align="center">
-  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=CS+%26+AI%2FML+Student;Aspiring+Software+Developer;DSA+%7C+Problem+Solving;Building+Ideas+Into+Reality" />
-</p>
-
-<p align="center">
-  <img alt="Raj Kushwaha" src="https://github.com/rajkushwahapvt-design.png?size=155" width="155" />
+  <sub>B.Tech CSE (AI & ML) @ Allenhouse Institute of Technology · 2024–2028 · 700+ LeetCode &amp; 600+ GFG Problems Solved</sub>
 </p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=rajkushwahapvt-design&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge" />
-  <img alt="Status" src="https://img.shields.io/badge/STATUS-BUILDING%20AND%20LEARNING-8A2BE2?style=for-the-badge" />
+  <a href="mailto:rajkushwahapvt@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/raj-kushwaha-1021a1329"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" /></a>
+  <a href="https://leetcode.com/u/Rajkushwaha2006"><img alt="LeetCode" src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/rajkushwaha2006"><img alt="GeeksforGeeks" src="https://img.shields.io/badge/GFG-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
 </p>
 
-<h2 align="center">🌌 ABOUT ME</h2>
+---
 
-<p align="center">
-  🎓 Third-year B.Tech student in Computer Science & AI/ML<br>
-  💻 Aspiring Software Developer<br>
-  🧠 Practicing Data Structures & Algorithms<br>
-  🚀 Building projects and learning new technologies<br>
-  🎯 Focused on becoming a better problem solver
+## 🧑‍💻 About Me
+
+- 🎓 Third-year **Computer Science (AI & ML)** student
+- 💻 Building web projects with **HTML, CSS, JavaScript and Python**
+- 🔭 Currently learning **backend development**
+- 🧠 Solved **700+ problems** each on LeetCode and GeeksforGeeks
+- 🎯 Preparing for placements and **SDE intern** roles
+- 📫 Reach me at: **rajkushwahapvt@gmail.com**
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
 </p>
 
-<h2 align="center">⚡ TECH STACK</h2>
+---
 
-<h3 align="center">PROGRAMMING LANGUAGES</h3>
-<p align="center">
-  <img alt="Python, JavaScript" src="https://skillicons.dev/icons?i=python,js&theme=dark" />
-</p>
+## 🚀 Featured Projects
 
-<h3 align="center">FRONTEND DEVELOPMENT</h3>
-<p align="center">
-  <img alt="HTML, CSS" src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-</p>
-
-<h3 align="center">DATABASE & TOOLS</h3>
-<p align="center">
-  <img alt="MongoDB, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=mongodb,git,github,vscode&theme=dark" />
-</p>
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table align="center">
+<table>
   <tr>
-    <td width="50%" align="center">
-      <b>🤖 AI Study Assistant</b><br>
-      AI-powered study assistance project.<br><br>
-      <a href="https://github.com/rajkushwahapvt-design/AI-Study-Assistant">
-        <img alt="Explore AI Study Assistant" src="https://img.shields.io/badge/EXPLORE%20PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
-      </a>
+    <td width="50%" valign="top">
+      🤖 <a href="https://github.com/rajkushwahapvt-design/AI-Study-Assistant"><b>AI Study Assistant</b></a><br>
+      AI-powered study assistance project to help with learning and doubt solving.<br><br>
+      <code>Python</code> <code>JavaScript</code> <code>AI API</code><br><br>
+      📂 <a href="https://github.com/rajkushwahapvt-design/AI-Study-Assistant">GitHub</a>
     </td>
-    <td width="50%" align="center">
-      <b>🏋️ Gym Management System</b><br>
-      A web-based gym management project.<br><br>
-      <a href="https://github.com/rajkushwahapvt-design/Gym-management-system">
-        <img alt="Explore Gym Management System" src="https://img.shields.io/badge/EXPLORE%20PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
+    <td width="50%" valign="top">
+      🏋️ <a href="https://github.com/rajkushwahapvt-design/Gym-management-system"><b>Gym Management System</b></a><br>
+      Web-based gym management project for handling members and gym activities.<br><br>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
+      📂 <a href="https://github.com/rajkushwahapvt-design/Gym-management-system">GitHub</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <b>💻 LeetCode Submissions</b><br>
-      DSA and problem-solving practice.<br><br>
-      <a href="https://github.com/rajkushwahapvt-design/leetcode-submissions">
-        <img alt="View LeetCode repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-00E5FF?style=for-the-badge&logo=leetcode&logoColor=black" />
-      </a>
+    <td width="50%" valign="top">
+      🌐 <a href="https://rajkushwahapvt-design.github.io"><b>Portfolio Website</b></a><br>
+      Personal portfolio with responsive design, dark-mode toggle and project showcase.<br><br>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
+      🔗 <a href="https://rajkushwahapvt-design.github.io">Live Demo</a>
     </td>
-    <td width="50%" align="center">
-      <b>🌐 Portfolio Website</b><br>
-      Personal portfolio and development work.<br><br>
-      <a href="https://github.com/rajkushwahapvt-design">
-        <img alt="View GitHub" src="https://img.shields.io/badge/VIEW%20GITHUB-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
+    <td width="50%" valign="top">
+      💻 <a href="https://github.com/rajkushwahapvt-design/leetcode-submissions"><b>LeetCode Submissions</b></a><br>
+      My DSA and problem-solving practice solutions.<br><br>
+      <code>Python</code> <code>DSA</code><br><br>
+      📂 <a href="https://github.com/rajkushwahapvt-design/leetcode-submissions">GitHub</a>
     </td>
   </tr>
 </table>
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img alt="Profile Views" src="https://img.shields.io/github/followers/rajkushwahapvt-design?style=for-the-badge&color=00E5FF&labelColor=050510" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=rajkushwahapvt-design&theme=tokyonight&background=0D1117&ring=00E5FF&fire=BC13FE&currStreakLabel=00E5FF&hide_border=true" width="90%" />
 </p>
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=rajkushwahapvt-design&theme=tokyonight&background=050510&ring=00E5FF&fire=BC13FE&currStreakLabel=00E5FF&hide_border=true" width="90%" />
+  <i>"Build things that matter."</i>
 </p>
 
-<h2 align="center">🔥 CONTRIBUTION ACTIVITY</h2>
-
 <p align="center">
-  <img alt="Contribution graph" src="https://ghchart.rshah.org/00E5FF/rajkushwahapvt-design" width="90%" />
-</p>
-
-
-<h2 align="center">🌐 CONNECT WITH ME</h2>
-
-<p align="center">
-  <a href="https://github.com/rajkushwahapvt-design">
-    <img alt="GitHub" src="https://skillicons.dev/icons?i=github&theme=dark" height="48" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/raj-kushwaha-1021a1329">
-    <img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" />
-  </a>
-</p>
-
-<h3 align="center">⚡ CODE • LEARN • BUILD • REPEAT</h3>
-
-<p align="center">
-  <img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:4B00FF,100:050510&height=110&section=footer" width="100%" />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=rajkushwahapvt-design&label=Profile+views&color=00E5FF&style=flat-square" />
 </p>
