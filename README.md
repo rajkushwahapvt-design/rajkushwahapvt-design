@@ -50,33 +50,42 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      🤖 <a href="https://github.com/rajkushwahapvt-design/AI-Study-Assistant"><b>AI Study Assistant (MERN + Gemini)</b></a><br>
+      🤖 <a href="https://github.com/rajkushwahapvt-design/ai_study_assistant"><b>AI Study Assistant (MERN + Gemini)</b></a><br>
       Full-stack MERN learning platform with JWT &amp; bcrypt auth, MongoDB Atlas sync, Gemini-generated subject chapters, customizable AI quizzes (1–25 Qs), flashcards, notes &amp; study planner.<br><br>
       <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>Gemini AI</code><br><br>
-      🔗 <a href="https://ai-study-assistant-23tf.onrender.com">Live Demo</a> · 📂 <a href="https://github.com/rajkushwahapvt-design/AI-Study-Assistant">GitHub</a>
+      🔗 <a href="https://ai-study-assistant-23tf.onrender.com">Live Demo</a> · 📂 <a href="https://github.com/rajkushwahapvt-design/ai_study_assistant">GitHub</a>
     </td>
     <td width="50%" valign="top">
       🏋️ <a href="https://github.com/rajkushwahapvt-design/Gym-management-system"><b>Gym Management System</b></a><br>
       Web-based gym management project for handling members and gym activities.<br><br>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
-      📂 <a href="https://github.com/rajkushwahapvt-design/Gym-management-system">GitHub</a>
+      🔗 <a href="https://rajkushwahapvt-design.github.io/Gym-management-system/">Live Demo</a> · 📂 <a href="https://github.com/rajkushwahapvt-design/Gym-management-system">GitHub</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      🌐 <a href="https://rajkushwahapvt-design.github.io"><b>Portfolio Website</b></a><br>
-      Personal portfolio with responsive design, dark-mode toggle and project showcase.<br><br>
+      🌐 <a href="https://github.com/rajkushwahapvt-design/Raj-kushwaha-portfolio-website"><b>Portfolio Website</b></a><br>
+      Personal portfolio showcasing MERN projects, skills, resume, coding profiles, and achievements.<br><br>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
-      🔗 <a href="https://rajkushwahapvt-design.github.io">Live Demo</a>
+      🔗 <a href="https://rajkushwahapvt-design.github.io/Raj-kushwaha-portfolio-website/">Live Demo</a> · 📂 <a href="https://github.com/rajkushwahapvt-design/Raj-kushwaha-portfolio-website">GitHub</a>
     </td>
     <td width="50%" valign="top">
-      💻 <a href="https://github.com/rajkushwahapvt-design/leetcode-submissions"><b>LeetCode Submissions</b></a><br>
+      💻 <a href="https://github.com/rajkushwahapvt-design/neetcode-submissions"><b>LeetCode / NeetCode Submissions</b></a><br>
       My DSA and problem-solving practice solutions.<br><br>
       <code>Python</code> <code>DSA</code><br><br>
-      📂 <a href="https://github.com/rajkushwahapvt-design/leetcode-submissions">GitHub</a>
+      📂 <a href="https://github.com/rajkushwahapvt-design/neetcode-submissions">GitHub</a>
     </td>
   </tr>
 </table>
+
+---
+
+## 📈 Recent Development Activity (Dec 13–14, 2026)
+
+- **15 Total Commits** across repositories from yesterday (`2026-12-13`) to today (`2026-12-14`):
+  - **9 commits** in <a href="https://github.com/rajkushwahapvt-design/ai_study_assistant"><code>ai_study_assistant</code></a> — Full MERN migration (React + Vite, Express 5, MongoDB Atlas, JWT &amp; bcrypt security, deep Gemini subject chapters, configurable AI quizzes, responsive navbar, and full docs).
+  - **4 commits** in <a href="https://github.com/rajkushwahapvt-design/Raj-kushwaha-portfolio-website"><code>Raj-kushwaha-portfolio-website</code></a> — Resume, project links, HTML fixes, and recent GitHub activity showcase.
+  - **2 commits** in <a href="https://github.com/rajkushwahapvt-design/rajkushwahapvt-design"><code>rajkushwahapvt-design</code></a> — Updated GitHub profile showcase, working project links, and recent commit log.
 
 ---
 
