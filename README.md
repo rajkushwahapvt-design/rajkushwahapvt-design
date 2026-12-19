@@ -51,8 +51,8 @@
   <tr>
     <td width="50%" valign="top">
       🤖 <a href="https://github.com/rajkushwahapvt-design/ai_study_assistant"><b>AI Study Assistant (MERN + Gemini)</b></a><br>
-      Full-stack MERN learning platform with JWT &amp; bcrypt auth, MongoDB Atlas sync, Gemini-generated subject chapters, customizable AI quizzes (1–25 Qs), flashcards, notes &amp; study planner.<br><br>
-      <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>Gemini AI</code><br><br>
+      Multi-page MERN learning platform with modular dashboard workspaces, JWT &amp; bcrypt auth, MongoDB Atlas sync, Gemini-generated tabbed chapters, customizable AI quizzes (1–25 Qs), interactive study planner, flashcards &amp; notes.<br><br>
+      <code>React</code> <code>React Router</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>Gemini AI</code><br><br>
       🔗 <a href="https://ai-study-assistant-23tf.onrender.com">Live Demo</a> · 📂 <a href="https://github.com/rajkushwahapvt-design/ai_study_assistant">GitHub</a>
     </td>
     <td width="50%" valign="top">
